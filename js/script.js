@@ -47,3 +47,17 @@ document.addEventListener("click", (event) => {
       setLangOpen(false);
    }
 });
+
+const videoBlock = document.querySelector(".video");
+const videoPlayBtn = document.querySelector(".video__play");
+const videoIframe = document.querySelector(".video__item");
+
+if (videoBlock && videoPlayBtn && videoIframe) {
+   videoPlayBtn.addEventListener("click", () => {
+      const src = videoIframe.dataset.src;
+      if (!src || videoBlock.classList.contains("video--playing")) return;
+
+      videoIframe.src = src;
+      videoBlock.classList.add("video--playing");
+   });
+}
