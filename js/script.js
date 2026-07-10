@@ -20,19 +20,19 @@ menuLinks.forEach((link) => {
    });
 });
 
-const lang = document.querySelector(".header__lang");
-const langBtn = document.querySelector(".header__lang-btn");
-const langCurrent = document.querySelector(".header__lang-current");
-const langOptions = document.querySelectorAll(".header__lang-option");
+const lang = document.querySelector(".lang");
+const langBtn = document.querySelector(".lang__btn");
+const langCurrent = document.querySelector(".lang__current");
+const langOptions = document.querySelectorAll(".lang__option");
 
 function setLangOpen(isOpen) {
-   lang.classList.toggle("header__lang--open", isOpen);
+   lang.classList.toggle("lang--open", isOpen);
    langBtn.setAttribute("aria-expanded", isOpen);
 }
 
 langBtn.addEventListener("click", (event) => {
    event.stopPropagation();
-   setLangOpen(!lang.classList.contains("header__lang--open"));
+   setLangOpen(!lang.classList.contains("lang--open"));
 });
 
 langOptions.forEach((option) => {

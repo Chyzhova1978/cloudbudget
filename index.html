@@ -28,10 +28,10 @@
                      </a>
                   </div>
 
-                  <button class="header__burger" type="button" aria-label="Open menu" aria-expanded="false">
-                     <span class="header__burger-line"></span>
-                     <span class="header__burger-line"></span>
-                     <span class="header__burger-line"></span>
+                  <button class="header__burger burger" type="button" aria-label="Open menu" aria-expanded="false">
+                     <span class="burger__line"></span>
+                     <span class="burger__line"></span>
+                     <span class="burger__line"></span>
                   </button>
                </div>
 
@@ -66,19 +66,19 @@
                   </nav>
 
                   <div class="header__login">
-                     <div class="header__lang">
-                        <span class="header__lang-current">EN</span>
-                        <button class="header__lang-btn" type="button" aria-label="Select language" aria-expanded="false">
-                           <img class="header__lang-icon" src="img/icon/vector.svg" alt="">
+                     <div class="lang">
+                        <span class="lang__current">EN</span>
+                        <button class="lang__btn" type="button" aria-label="Select language" aria-expanded="false">
+                           <img class="lang__icon" src="img/icon/vector.svg" alt="Language dropdown arrow">
                         </button>
-                        <ul class="header__lang-dropdown">
-                           <li class="header__lang-item"><button class="header__lang-option" type="button">EN</button></li>
-                           <li class="header__lang-item"><button class="header__lang-option" type="button">UK</button></li>
-                           <li class="header__lang-item"><button class="header__lang-option" type="button">ES</button></li>
-                           <li class="header__lang-item"><button class="header__lang-option" type="button">FR</button></li>
-                           <li class="header__lang-item"><button class="header__lang-option" type="button">DE</button></li>
-                           <li class="header__lang-item"><button class="header__lang-option" type="button">IT</button></li>
-                           <li class="header__lang-item"><button class="header__lang-option" type="button">AR</button></li>
+                        <ul class="lang__dropdown">
+                           <li class="lang__item"><button class="lang__option" type="button">EN</button></li>
+                           <li class="lang__item"><button class="lang__option" type="button">UK</button></li>
+                           <li class="lang__item"><button class="lang__option" type="button">ES</button></li>
+                           <li class="lang__item"><button class="lang__option" type="button">FR</button></li>
+                           <li class="lang__item"><button class="lang__option" type="button">DE</button></li>
+                           <li class="lang__item"><button class="lang__option" type="button">IT</button></li>
+                           <li class="lang__item"><button class="lang__option" type="button">AR</button></li>
                         </ul>
                      </div>
                      <a class="header__btn" href="#">LOGIN</a>                           
@@ -98,7 +98,7 @@
                   </h1>
 
                   <div class="hero__text">
-                     <p class="hero__text-item">
+                     <p class="hero__descr">
                         Cloud budget management for everyone. Only €69.95 a Month After a 7 Day Trial of Up to €4.99
                      </p>
                   </div>
@@ -132,11 +132,10 @@
                   <a class="overview__link" href="#">Learn More</a>
                </div>
 
-
                <div id="video" class="overview__video video">
-                  <img class="video__poster" src="img/video/video.jpg" alt="">
+                  <img class="video__poster" src="img/video/video.jpg" alt="CloudBudget software overview video preview">
                   <button class="video__play" type="button" aria-label="Play video">
-                     <span class="video__play-icon" aria-hidden="true"></span>
+                     <span class="video__icon" aria-hidden="true"></span>
                   </button>
                   <iframe
                      class="video__item"
@@ -147,9 +146,6 @@
                      allowfullscreen>
                   </iframe>
                </div>
-
-
-   
 
                </div>
             </div>
@@ -169,10 +165,10 @@
                         <div class="features__media">
                            <img class="features__image" src="img/feature/bg-1.jpg" alt="Person holding euro banknotes in cupped hands">
                         </div>
-                        <div class="features__card">
-                           <h3 class="features__card-title">Supports All Currencies and Cards</h3>
-                           <p class="features__card-text">We support all popular currencies and is fully customizable to add</p>
-                           <a class="features__card-link" href="#">Read More</a>
+                        <div class="card">
+                           <h3 class="card__title">Supports All Currencies and Cards</h3>
+                           <p class="card__text">We support all popular currencies and is fully customizable to add</p>
+                           <a class="card__link" href="#">Read More</a>
                         </div>
                      </article>
 
@@ -180,10 +176,10 @@
                         <div class="features__media">
                            <img class="features__image" src="img/feature/bg-2.jpg" alt="Hands holding a smartphone">
                         </div>
-                        <div class="features__card">
-                           <h3 class="features__card-title">Manage your expenses on the go</h3>
-                           <p class="features__card-text">You can access your account from anywhere in the world on any device</p>
-                           <a class="features__card-link" href="#">Read More</a>
+                        <div class="card">
+                           <h3 class="card__title">Manage your expenses on the go</h3>
+                           <p class="card__text">You can access your account from anywhere in the world on any device</p>
+                           <a class="card__link" href="#">Read More</a>
                         </div>
                      </article>
 
@@ -191,10 +187,10 @@
                         <div class="features__media">
                            <img class="features__image" src="img/feature/bg-3.jpg" alt="Modern office hallway">
                         </div>
-                        <div class="features__card">
-                           <h3 class="features__card-title">Cloud Budget Management Software</h3>
-                           <p class="features__card-text">Our software is made so you can access and manage your budget</p>
-                           <a class="features__card-link" href="#">Read More</a>
+                        <div class="card">
+                           <h3 class="card__title">Cloud Budget Management Software</h3>
+                           <p class="card__text">Our software is made so you can access and manage your budget</p>
+                           <a class="card__link" href="#">Read More</a>
                         </div>
                      </article>
                   </div>
@@ -214,37 +210,37 @@
                      <article class="technology__item">
                         <div class="technology__icon">
                            <span class="technology__number">01</span>
-                           <img class="technology__icon-img" src="img/icon/cloud.svg" alt="">
+                           <img class="technology__image" src="img/icon/cloud.svg" alt="Icon cloud">
                         </div>
-                        <h3 class="technology__card-title">Cloud Storage</h3>
-                        <p class="technology__card-text">Access your account from anywhere in the world on any device</p>
+                        <h3 class="technology__subtitle">Cloud Storage</h3>
+                        <p class="technology__descr">Access your account from anywhere in the world on any device</p>
                      </article>
 
                      <article class="technology__item">
                         <div class="technology__icon">
                            <span class="technology__number">02</span>
-                           <img class="technology__icon-img" src="img/icon/secure.svg" alt="">
+                           <img class="technology__image" src="img/icon/secure.svg" alt="Icon secure">
                         </div>
-                        <h3 class="technology__card-title">Secure</h3>
-                        <p class="technology__card-text">All your information is stored on secure cloud servers</p>
+                        <h3 class="technology__subtitle">Secure</h3>
+                        <p class="technology__descr">All your information is stored on secure cloud servers</p>
                      </article>
 
                      <article class="technology__item">
                         <div class="technology__icon">
                            <span class="technology__number">03</span>
-                           <img class="technology__icon-img" src="img/icon/pdf.svg" alt="">
+                           <img class="technology__image" src="img/icon/pdf.svg" alt="Icon pdf">
                         </div>
-                        <h3 class="technology__card-title">PDF Download</h3>
-                        <p class="technology__card-text">Download any of your reports in PDF format</p>
+                        <h3 class="technology__subtitle">PDF Download</h3>
+                        <p class="technology__descr">Download any of your reports in PDF format</p>
                      </article>
 
                      <article class="technology__item">
                         <div class="technology__icon">
                            <span class="technology__number">04</span>
-                           <img class="technology__icon-img" src="img/icon/pdf.svg" alt="">
+                           <img class="technology__image" src="img/icon/pdf.svg" alt="Icon pdf">
                         </div>
-                        <h3 class="technology__card-title">CSV Download</h3>
-                        <p class="technology__card-text">All your information is stored on secure cloud servers</p>
+                        <h3 class="technology__subtitle">CSV Download</h3>
+                        <p class="technology__descr">All your information is stored on secure cloud servers</p>
                      </article>
                   </div>
 
@@ -276,8 +272,8 @@
                   </div>
 
                   <div class="focus__gallery">
-                     <img class="focus__photo focus__photo--back-left" src="img/feature/photo-bg-3.jpg" alt="">
-                     <img class="focus__photo focus__photo--back-right" src="img/feature/photo-bg-2.jpg" alt="">
+                     <img class="focus__photo focus__photo--back-left" src="img/feature/photo-bg-3.jpg" alt="Person tracking spending on a mobile device">
+                     <img class="focus__photo focus__photo--back-right" src="img/feature/photo-bg-2.jpg" alt="Person reviewing personal budget and expenses">
                      <img class="focus__photo focus__photo--front" src="img/feature/photo-bg-1.jpg" alt="Person managing budget at a table">
                   </div>
 
@@ -324,49 +320,53 @@
          <div class="footer__container">
             <div class="footer__body">
 
-               <div class="footer__col">
-                  <h3 class="footer__title">Address</h3>
-                  <address class="footer__address">
-                     Pipang Ltd, Griva Digeni,<br>
-                     81-83 Jacovides Tower, 1st Floor<br>
-                     1090 Picosia USA
-                  </address>
-               </div>
-
-               <div class="footer__col">
-                  <h3 class="footer__title">Services</h3>
-                  <ul class="footer__list">
-                     <li class="footer__item"><a class="footer__link" href="#">Overview</a></li>
-                     <li class="footer__item"><a class="footer__link" href="#">Features</a></li>
-                     <li class="footer__item"><a class="footer__link" href="#">Technology</a></li>
-                     <li class="footer__item"><a class="footer__link" href="#">Terms &amp; Conditions</a></li>
-                     <li class="footer__item"><a class="footer__link" href="#">Privecy</a></li>
-                  </ul>
-               </div>
-
-               <div class="footer__col">
-                  <h3 class="footer__title">Get in Touch</h3>
-                  <a class="footer__contact" href="mailto:info@cloudbudget.com">info@cloudbudget.com</a>
-                  <a class="footer__contact" href="tel:+18447217120">+1 844-721-7120</a>
-                  <div class="footer__social">
-                     <a class="footer__social-link" href="#" aria-label="Facebook"><img src="img/icon/icon-facebook.svg" alt="Facebook"></a>
-                     <a class="footer__social-link" href="#" aria-label="LinkedIn"><img src="img/icon/icon-linkedin.svg" alt="LinkedIn"></a>
-                     <a class="footer__social-link" href="#" aria-label="Twitter"><img src="img/icon/icon-twitter.svg" alt="Twitter"></a>
+               <div class="footer__content">
+                  <div class="footer__col">
+                     <h3 class="footer__title">Address</h3>
+                     <address class="footer__address">
+                        Pipang Ltd, Griva Digeni,<br>
+                        81-83 Jacovides Tower, 1st Floor<br>
+                        1090 Picosia USA
+                     </address>
+                  </div>
+   
+                  <div class="footer__col">
+                     <h3 class="footer__title">Services</h3>
+                     <ul class="footer__list">
+                        <li class="footer__item"><a class="footer__link" href="#">Overview</a></li>
+                        <li class="footer__item"><a class="footer__link" href="#">Features</a></li>
+                        <li class="footer__item"><a class="footer__link" href="#">Technology</a></li>
+                        <li class="footer__item"><a class="footer__link" href="#">Terms &amp; Conditions</a></li>
+                        <li class="footer__item"><a class="footer__link" href="#">Privecy</a></li>
+                     </ul>
+                  </div>
+   
+                  <div class="footer__col">
+                     <h3 class="footer__title">Get in Touch</h3>
+                     <a class="footer__contact" href="mailto:info@cloudbudget.com">info@cloudbudget.com</a>
+                     <a class="footer__contact" href="tel:+18447217120">+1 844-721-7120</a>
+                     <div class="socials">
+                        <a class="socials__link" href="#" aria-label="Facebook"><img src="img/icon/icon-facebook.svg" alt="Facebook"></a>
+                        <a class="socials__link" href="#" aria-label="LinkedIn"><img src="img/icon/icon-linkedin.svg" alt="LinkedIn"></a>
+                        <a class="socials__link" href="#" aria-label="Twitter"><img src="img/icon/icon-twitter.svg" alt="Twitter"></a>
+                     </div>
+                  </div>
+   
+                  <div class="footer__col">
+                     <h3 class="footer__title">We Support</h3>
+                     <div class="footer__payments">
+                        <img class="footer__payment" src="img/logo/secure.svg" alt="Verified by Visa">
+                     </div>
                   </div>
                </div>
 
-               <div class="footer__col">
-                  <h3 class="footer__title">We Support</h3>
-                  <div class="footer__payments">
-                     <img class="footer__payment" src="img/icon/visa-verified.svg" alt="Verified by Visa">
-                     <img class="footer__payment" src="img/icon/visa.svg" alt="Visa">
-                     <img class="footer__payment" src="img/icon/mastercard.svg" alt="MasterCard SecureCode">
-                  </div>
+               <div class="footer__copyright">
+                  <p>Copyright 2018 CloudBudget</p>
                </div>
 
             </div>
 
-            <p class="footer__copyright">Copyright 2018 CloudBudget</p>
+            
          </div>
       </footer>
    </div>
